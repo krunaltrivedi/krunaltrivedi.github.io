@@ -15,3 +15,7 @@ Passionately Curious
   <br/>A 4 character context window is maintained and next single charecter is predicted using this window.
   <br/>This is more accurate and provide more realistic bird names.
 
+4. [Guess The Bird](https://github.com/krunaltrivedi/ml/blob/main/Guess_The_Bird.ipynb)(MLP + CBOW):
+  <br/>PyTorch style MLP model learns from data i.e. colour, size, habitat about the bird
+  <br/>Model uses CBOW to Average user input. It outputs top probablities of birds fitting the description.
+
